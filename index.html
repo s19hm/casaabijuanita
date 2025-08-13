@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Casa Abi Juanita · Estudios en Isla Mujeres</title>
+  <meta name="description" content="Acceso rápido a 4 estudios de Airbnb en Isla Mujeres y contacto por WhatsApp" />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#05111d;
+      --ocean1:#0ea5e9;
+      --ocean2:#22d3ee;
+      --card:rgba(255,255,255,.06);
+      --stroke:rgba(255,255,255,.10);
+      --text:#e6f1ff;
+      --muted:#9fb4cc;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:"Outfit", system-ui, sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 700px at 80% -10%, rgba(14,165,233,.2), transparent 60%),
+        radial-gradient(900px 500px at 10% 110%, rgba(125,211,252,.18), transparent 55%),
+        linear-gradient(180deg, #061424, #030a12 60%);
+    }
+    .wrap{display:grid; place-items:center; min-height:100dvh; padding:24px}
+    .hero{
+      width:min(980px, 92vw);
+      position:relative;
+      padding:28px; border-radius:28px;
+      background:linear-gradient(180deg, var(--card), rgba(255,255,255,.03));
+      border:1px solid var(--stroke);
+      box-shadow:0 20px 60px rgba(0,0,0,.45);
+      backdrop-filter: blur(8px);
+    }
+    h1{font-size:clamp(24px, 4.8vw, 44px); margin:8px 0 6px}
+    .sub{color:var(--muted); font-size:clamp(14px, 2.8vw, 18px); margin:0 0 12px}
+    .contact{
+      display:flex; align-items:center; gap:10px; font-size:clamp(14px, 2.8vw, 18px);
+      background:rgba(37,211,102,.15); padding:10px 14px; border-radius:12px;
+      margin-bottom:18px; color:#25d366;
+    }
+    .links{display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:14px}
+    a.card{
+      text-decoration:none; color:var(--text);
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid var(--stroke);
+      border-radius:20px; padding:16px; display:flex; gap:14px; align-items:center; justify-content:space-between;
+      transition:transform .08s ease, box-shadow .2s ease, border-color .2s ease;
+    }
+    a.card:hover{ transform: translateY(-2px); box-shadow:0 14px 40px rgba(0,0,0,.35); border-color:rgba(255,255,255,.18) }
+    .left{display:flex; gap:14px; align-items:center}
+    .icon{width:44px; height:44px; border-radius:14px; display:grid; place-items:center; font-size:22px; background:radial-gradient(circle at 30% 30%, rgba(34,211,238,.35), rgba(14,165,233,.16))}
+    .title{font-weight:700; font-size:18px}
+    .url{font-size:12px; color:var(--muted)}
+    .footer{margin-top:18px; color:var(--muted); font-size:12px; text-align:center}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Casa Abi Juanita</h1>
+      <p class="sub">Estudios en Isla Mujeres · <em>Studios in Isla Mujeres</em></p>
+      <a class="contact" href="https://wa.me/529981103949" target="_blank" rel="noopener">
+        📱 <span>Número / Number: 998 110 3949</span>
+      </a>
+      <div class="links">
+        <a class="card" href="https://www.airbnb.mx/rooms/45451500?guests=1&adults=1&viralityEntryPoint=1&s=76&unique_share_id=1c346974-9ddd-421f-aec4-3a6513304fb3" target="_blank" rel="noopener">
+          <div class="left"><div class="icon">🌊</div><div><div class="title">Studio 1</div><div class="url">airbnb.mx/rooms/45451500</div></div></div>
+          <div>↗</div>
+        </a>
+        <a class="card" href="https://www.airbnb.mx/rooms/703837548942046842?guests=1&adults=1&viralityEntryPoint=1&s=76&unique_share_id=47480728-629b-4159-a66b-f25a2ddd2a12" target="_blank" rel="noopener">
+          <div class="left"><div class="icon">🌴</div><div><div class="title">Studio 2</div><div class="url">airbnb.mx/rooms/703837548942046842</div></div></div>
+          <div>↗</div>
+        </a>
+        <a class="card" href="https://www.airbnb.mx/rooms/45466454?guests=1&adults=1&viralityEntryPoint=1&s=76&unique_share_id=e9de04d9-28c6-4c37-b40f-d0e3c5750965" target="_blank" rel="noopener">
+          <div class="left"><div class="icon">🐚</div><div><div class="title">Studio 3</div><div class="url">airbnb.mx/rooms/45466454</div></div></div>
+          <div>↗</div>
+        </a>
+        <a class="card" href="https://www.airbnb.mx/rooms/1002192394164026108?guests=1&adults=1&viralityEntryPoint=1&s=76&unique_share_id=c91e1006-61a2-422f-bd11-91ca50e135f9" target="_blank" rel="noopener">
+          <div class="left"><div class="icon">🌅</div><div><div class="title">Studio 4</div><div class="url">airbnb.mx/rooms/1002192394164026108</div></div></div>
+          <div>↗</div>
+        </a>
+      </div>
+      <div class="footer">© <span id="year"></span> Casa Abi Juanita · Isla Mujeres</div>
+    </section>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
